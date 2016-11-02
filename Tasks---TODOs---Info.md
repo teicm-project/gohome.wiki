@@ -1,5 +1,9 @@
-Το ***link*** για όλα τα tasks: [Task Sheet](https://docs.google.com/spreadsheets/d/1WosmPEhBAsb-8_iFcwv3tY-7IWUVoqPZwgqS4RMsjX0/edit?usp=sharing)
+Το ***link*** για όλα τα tasks: [backlog](https://easybacklog.com/accounts/20316/backlogs/219680)
+
+Για το παραπάνω link θα χρειαστείτε λογαριασμό (δωρεάν).
+
+***
 
 Όλα τα ενεργά tasks θα βρίσκονται και στα ***Issues***.
 
-***
+
